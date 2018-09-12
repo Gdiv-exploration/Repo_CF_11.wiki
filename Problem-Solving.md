@@ -21,3 +21,30 @@
 |12|Do you want the machine to dust and iron the clothes?|
 |13|Do you want to spray the fragrance on the clothes?|
 
+|SI.NO|Answers such as|This questions helps the designer to|
+|------|---------------|------------------------------------|
+|1|14+|Establish Client's Objective|
+|2|Yes, the machine should be portable|
+|3|Yes, it should have an option for remote contol|
+|4|The machine should be used for business purpose|
+|5|It should be customer friendly and sturdy enough|
+|6|Yes, the machine should fold only dupattas, stoles, t-shirts and shirts|Identify Constraints|
+|7|2-3 clothes in 15 minutes|
+|8|The machine should be able to take the load of min 4 kg|
+|9|4000/-|
+|10|Yes, it should display the option separately|Establish Functions|
+|11|To fold the clothes neatly, flatly and quickly|
+|12|Yes, the machine should dust and iron the clothes|
+|13|Yes, the machine should spray fragrance on the clothes|
+
+## Obtain the information through basic survey and customer interaction and arrive at requirements
+|SI.NO|Observation and from Lit Survey|Requirements|
+|-----|-------------------------------|------------|
+|     |                               |            |
+|     |                               |            |
+|     |                               |            |
+|     |                               |            |
+|     |                               |            |
+
+
+
