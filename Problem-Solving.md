@@ -95,5 +95,19 @@ Design a machine that will help the customers in folding clothes which is user f
 Design a machine that will help the customers in folding clothes which is user friendly, safe, portable and can be controlled remotely. It should be able to fold t-shirts, shirts, stoles, dupattas and pants. It should fold 2-3 clothes in 15 minutes. The cost should not exceed Rs.4000 and it should be able to handle a load of 3kgs.
 
 
+## **1.3 Establish Functions**
+
+1. Should display various options like ironing, dusting and folding 
+2. Spray fragrance 
+3. Fold clothes neatly, flatly and quickly
+4. Iron and dust clothes
+
+## **Problem definition version 1.3**
+
+Design a machine that will help the customers in folding clothes which is user friendly, safe, portable and can be controlled remotely. It should be able to fold t-shirts, shirts, stoles, and dupattas. It should fold 2-3 clothes in 15 minutes. The cost should not exceed Rs.4000 and it should be able to handle a load of 3kgs. The machine should be able to display various options like folding, ironing and dusting. It should iron, dust and fold clothes neatly, flatly and quickly and spray fragrance on it.
+
+
+
+
 
 
