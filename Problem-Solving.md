@@ -46,5 +46,36 @@
 |     |                               |            |
 |     |                               |            |
 
+## 1.1 Identify client's objectives
+
+**Step 1**:Prepare a list of design objectives
+
+|SI.NO|Objectives|
+|-----|----------|
+|1|User friendly|
+|2|Control remotely|
+|3|Business|
+|4|Portability|
+|5|Safety|
+
+## 1.2 Prioritize the identified design objectives
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
+
+|Objectives|Control Remotely|Portability|Safety|User Friendly|Score|
+|----------|----------------|-----------|------|-------------|-----|
+|**Control Remotely**|***|0|0|0|**0**|
+|**Portability**|1|***|0|0|**1**|
+|**Safety**|1|1|***|0|**2**|
+|**User friendly**|1|1|1|***|**3**|
+
+## Rank the objectives in order of decreasing value of importance and list it
+
+1. User friendly
+2. Safety
+3. Portability
+4. Control Remotely
+
+**Based on information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows**
+
 
 
