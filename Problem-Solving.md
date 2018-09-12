@@ -77,5 +77,23 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 **Based on information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows**
 
+## **Problem definiton version 1.1**
+
+Design a machine that will help the customers in folding clothes which is user friendly, safe, portable and can be controlled remotely.
+
+
+## **1.2 Identify Constraints**
+
+1. Must be able to fold t-shirts, shirts, stoles, dupattas and pants
+2. Cost should not exceed Rs4000
+3. Should be able to fold 2-3 clothes in 15 minutes
+4. Should be able to handle load of 3kgs
+
+
+## **Problem definition version 1.2**
+
+Design a machine that will help the customers in folding clothes which is user friendly, safe, portable and can be controlled remotely. It should be able to fold t-shirts, shirts, stoles, dupattas and pants. It should fold 2-3 clothes in 15 minutes. The cost should not exceed Rs.4000 and it should be able to handle a load of 3kgs.
+
+
 
 
