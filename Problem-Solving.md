@@ -7,4 +7,4 @@
 
 |SI.NO|Questions such as|This questions helps the designer to|
 |-----|-----------------|------------------------------------|
-|1|
+|1|What age group of people will use the machine?|
