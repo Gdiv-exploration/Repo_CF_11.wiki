@@ -1,1 +1,0 @@
-# Gathering Pertinant Information
