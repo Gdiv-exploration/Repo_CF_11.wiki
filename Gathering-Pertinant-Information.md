@@ -10,4 +10,5 @@ The cloth folding machine makes work easier for the salesmen as it folds and arr
 3. Increased consistency & flexibility.
 
 ## **Existing solution to the problem**
+### **1. Foldimate** 
 
