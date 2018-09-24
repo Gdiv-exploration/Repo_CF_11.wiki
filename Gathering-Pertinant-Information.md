@@ -29,3 +29,14 @@ The T-FOLD, is a specialized textile folding machine to creates the perfect solu
 ![](https://www.nimblechapps.com/wp-content/uploads/2017/01/Landroid-Laundry-Folding-Robot.jpeg)
 
 The Laundroid is a home robot, used to automatically wash, dry, ironing, sort and fold clothes to a dedicated closet. It was first introduced and demonstrated at the 2015 CEATEC consumer electronics show in Tokyo. It was jointly developed by Daiwa House, Panasonic, and Seven Dreamers. Laundroid uses multiple robotic arms to pick up the clothes, which are then scanned by cameras. It’s connected by Wi-Fi to a server that uses artificial intelligence to analyze the object, and a neural network containing 256,000 images of different clothing items. The robot arms then determine the best way to handle the clothing, where to hold it up by, and how it should be folded. You’ll need a couple of hours for it to finish folding a load of laundry, as one T-shirt takes about 5–10 minutes to fold.
+
+## **DIY Projects**
+
+### **1. Shirt folding board**
+![](http://distl.co/wp-content/uploads/2018/05/introduction-clothes-folding-board-nz-1.jpg)
+
+This is a simple cloth folding machine which can be prepared at home, steps involved in this are;
+1. Place a shirt face down centred on the board.
+2. Fold one side panel over and back.
+3. Fold the other side panel over and back.
+4. Fold the bottom centre panel up and back.
