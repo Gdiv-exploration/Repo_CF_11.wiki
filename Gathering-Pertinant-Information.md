@@ -51,5 +51,3 @@ This is a simple cloth folding machine which can be prepared at home, steps invo
 
 ### Table 1 Information Collected by various sources
 
-|Sl No. |Components or parts used| Mechanisms/working Principle identified| Links|
-
