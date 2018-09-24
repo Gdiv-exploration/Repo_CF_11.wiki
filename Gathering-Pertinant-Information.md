@@ -40,3 +40,13 @@ This is a simple cloth folding machine which can be prepared at home, steps invo
 2. Fold one side panel over and back.
 3. Fold the other side panel over and back.
 4. Fold the bottom centre panel up and back.
+
+## **Components needed for the machine**
+
+1. Large gear
+2. Motor
+3. Small gear
+4. Shaft
+5. Crank attachment
+
+### Table 1 Information Collected by various sources
