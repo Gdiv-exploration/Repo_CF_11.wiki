@@ -51,3 +51,57 @@ This is a simple cloth folding machine which can be prepared at home, steps invo
 
 ### Table 1 Information Collected by various sources
 
+
+|Sl No.|Components or parts used(Electronics/Mechanical)|Mechanisms/working Principle identified|Links|
+|------|-------------|-----------|--------------------------|
+| 1 | Motor (E) | It converts electrical energy into mechanical energy | https://electronics.howstuffworks.com/motor.htm |
+|2.|Crank (M)|It converts circular motion into reciprocating motion|https://www.britannica.com/technology/slider-crank-mechanism|
+|3.|Gears (M)|Gears are mechanisms that mesh together via teeth and are used to transmit rotary motion from one shaft to another|http://www.china-reducers.com/working-principle.html|
+|4.|Shaft (M)|A shaft is a rotating machine element, usually circular in cross section, which is used to transmit power from one part to another, or from a machine which produces power to a machine which absorbs power.[1] The various members such as pulleys and gears are mounted on it.|https://www.revolvy.com/page/Shaft-%28mechanical-engineering%29?|
+
+## **Direct solutions**
+### **1.Increase the no. of labours:** 
+ The problems faced in the shops during festivals can be solved by increasing the number of labours/ salesmen. As the crowd can be easily controlled if there are many people.
+
+![](http://im.rediff.com/money/2017/jun/23sale1.jpg)
+
+### **2. Using barriers:**
+Drawing huge crowds to stores for the holiday sales season or major promotions is a giant priority for retailers, particularly as brick-and-mortar stores feel the pressure from online competitors. Getting customers in the aisles is only half the job – providing an organized retail space that promotes a safe and enjoyable shopping experience is the other half. Queue management and crowd control techniques are becoming increasingly important to retailers as data emerges showing that reducing wait times, increasing browsing opportunities, and providing an organized environment helps improve sales at retail locations. For industry-standard queue management, The Crowd Controller offers a number of products that allow retailers to better control traffic in their stores, increasing browse time and cutting into waits at checkout.
+
+![](https://static.seattletimes.com/wp-content/uploads/2018/01/01222018_amazon-go-ringman_130017-1242x392.jpg)
+
+### **3.Increasing the size of the shops:**
+By increasing the no of shops or the size of the shops the crowd can be controlled easily as the space is increased which helps the salesmen in entertaining everyone easily.
+
+![](https://www.wheelsonourfeet.com/wp-content/uploads/2014/12/Saree-Shopping-in-Chennai-6.jpg)
+
+## **References**
+### **1) WebPages**
+
+[1]  https://cdn4.dogonews.com/images/4c9c8687-f54c-430a-86b4-bdd1920e79b0/4935b1536843f2cea1a96b8c00f2478e.jpg
+ 
+[2]  http://autogarment.com/folding-machine-works-as-fabric-folders-in-textile-mills/
+
+[3]  http://dekkenusa.com/t-fold/
+
+[4]  https://laundroid.sevendreamers.com/en/
+
+[5]  https://www.instructables.com/id/Shirt-Folding-Board-from-Cardboard-and-Duct-Tape/
+
+[6]  http://www.rediff.com/business/report/why-its-wrong-to-discount-brand-factorys-success/20170627.htm 
+
+[7]  https://www.seattletimes.com/business/amazon/amazon-go-draws-crowds-how-does-it-work-answers-to-questions-on-the-new-retail-store/
+
+[8]  https://www.wheelsonourfeet.com/wp-content/uploads/2014/12/Saree-Shopping-in-Chennai-6.jpg
+
+### **2) Articles **
+1. Selker, Ted and Gal Rozov. _Fabric article folding machine and method_ 10 Mar. 2015
+1. Warren,  James M. _Device for folding articles_ 25 Aug. 1995
+
+### **3) Books**
+
+1.	file:///C:/Users/charl/AppData/Local/Packages/microsoft.windowscommunicationsapps_8wekyb3d8bbwe/LocalState/Files/S0/142/Cloth%20Folding%20Machine[281].pdf
+
+
+
+
