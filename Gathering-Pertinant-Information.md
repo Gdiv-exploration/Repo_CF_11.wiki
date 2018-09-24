@@ -94,7 +94,8 @@ By increasing the no of shops or the size of the shops the crowd can be controll
 
 [8]  https://www.wheelsonourfeet.com/wp-content/uploads/2014/12/Saree-Shopping-in-Chennai-6.jpg
 
-### **2) Articles **
+### **2) Articles**
+
 1. Selker, Ted and Gal Rozov. _Fabric article folding machine and method_ 10 Mar. 2015
 1. Warren,  James M. _Device for folding articles_ 25 Aug. 1995
 
