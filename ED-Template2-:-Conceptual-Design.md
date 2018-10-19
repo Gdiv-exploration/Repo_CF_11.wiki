@@ -34,7 +34,9 @@ Design a machine that will help the customers in folding clothes which is user f
 
 ## Task 2.5: Glass box representation 
 
+![](https://user-images.githubusercontent.com/42732784/47203796-0a3f9500-d39f-11e8-8d63-8e284d4c034c.jpg)
 
+## Task 2.6: 
 
 
 
