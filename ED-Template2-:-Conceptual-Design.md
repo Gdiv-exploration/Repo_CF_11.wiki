@@ -24,6 +24,18 @@ Design a machine that will help the customers in folding clothes which is user f
 
 ## Task 2.4: Inputs , Outputs of the system and Black Box model.
  
+|Inputs|Outputs|
+|---|---|
+|1. Data - User Input| Acknowledgement |
+|2. Material - Cloth | Folded Clothes|
+|3. Energy - Power Source| Sound & Mechanical Energy|
+
+![](https://user-images.githubusercontent.com/42732784/47203769-fd22a600-d39e-11e8-8349-30bd63eef9f8.jpg)
+
+## Task 2.5: Glass box representation 
+
+
+
 
 
                     
