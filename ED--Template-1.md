@@ -31,7 +31,7 @@
 |7|2-3 clothes in 15 minutes|
 |8|The machine should be able to take the load of min 4 kg|
 |9|5000/-|
-|10|Yes, it should display the option |Establish Functions|
+|10|No,it should not display options |Establish Functions|
 |11|To fold the clothes neatly, flatly and quickly|
 
 
