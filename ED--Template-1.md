@@ -35,15 +35,6 @@
 |11|To fold the clothes neatly, flatly and quickly|
 
 
-## Obtain the information through basic survey and customer interaction and arrive at requirements
-|SI.NO|Observation and from Lit Survey|Requirements|
-|-----|-------------------------------|------------|
-|     |                               |            |
-|     |                               |            |
-|     |                               |            |
-|     |                               |            |
-|     |                               |            |
-
 ## 1.1 Identify client's objectives
 
 **Step 1**:Prepare a list of design objectives
