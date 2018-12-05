@@ -24,13 +24,13 @@
 |------|---------------|------------------------------------|
 |1|14+|Establish Client's Objective|
 |2|Yes, the machine should be portable|
-|3|Yes, it should be controlled using buttons|
+|3|Yes, it should be controlled auotomatically|
 |4|The machine should be used for business purpose|
 |5|It should be customer friendly and sturdy enough|
 |6|Yes, the machine should fold only t-shirts and shirts|Identify Constraints|
 |7|2-3 clothes in 15 minutes|
 |8|The machine should be able to take the load of min 4 kg|
-|9|4000/-|
+|9|5000/-|
 |10|Yes, it should display the option |Establish Functions|
 |11|To fold the clothes neatly, flatly and quickly|
 
@@ -51,7 +51,7 @@
 |SI.NO|Objectives|
 |-----|----------|
 |1|User friendly|
-|2|Control remotely|
+|2|Control automatically|
 |3|Business|
 |4|Portability|
 |5|Safety|
@@ -61,7 +61,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 |Objectives|Control using buttons|Portability|Safety|User Friendly|Score|
 |----------|----------------|-----------|------|-------------|-----|
-|**Control using buttons**|***|0|0|0|**0**|
+|**Controlled automatically**|***|0|0|0|**0**|
 |**Portability**|1|***|0|0|**1**|
 |**Safety**|1|1|***|0|**2**|
 |**User friendly**|1|1|1|***|**3**|
@@ -71,7 +71,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 1. User friendly
 2. Safety
 3. Portability
-4. Control using buttons
+4. Control auomatically
 
 **Based on information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows**
 
@@ -83,19 +83,19 @@ Design a machine that will help the customers in folding clothes which is user f
 ## **1.2 Identify Constraints**
 
 1. Must be able to fold t-shirts & shirts
-2. Cost should not exceed Rs4000
+2. Cost should not exceed Rs5000
 3. Should be able to fold 2-3 clothes in 15 minutes
 4. Should be able to handle load of 3kgs
 
 
 ## **Problem definition version 1.2**
 
-Design a machine that will help the customers in folding clothes which is user friendly, safe, portable and can be controlled using buttons. It should be able to fold t-shirts, shirts and pants. It should fold 2-3 clothes in 15 minutes. The cost should not exceed Rs.4000 and it should be able to handle a load of 3kgs.
+Design a machine that will help the customers in folding clothes which is user friendly, safe, portable and can be controlled automatically. It should be able to fold t-shirts and shirts . It should fold 2-3 clothes in 15 minutes. The cost should not exceed Rs.5000 and it should be able to handle a load of 3kgs.
 
 ## **1.3 Establish Functions**
 
-1. Should display option of start and end of the process  
-2. Fold clothes neatly, flatly and quickly
+  
+1. Fold clothes neatly, flatly and quickly
 
 
 ## **Problem definition version 1.3**
