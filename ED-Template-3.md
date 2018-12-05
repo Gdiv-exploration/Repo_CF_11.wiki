@@ -25,9 +25,9 @@
 |Portability|+|datum|--|--|
 |Use of standard parts|++|datum|++|++|
 |Cost|+|datum|+|-|
-|+ Score|7|datum|4|3|
-|- Score|-|datum|4|4|
-|Total|51|datum|4|-10|
+|+ Score|7|-|4|3|
+|- Score|-|-|4|4|
+|Total|51|-|4|-10|
 
 The best concept selected is
 
