@@ -77,7 +77,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 ## **Problem definiton version 1.1**
 
-Design a machine that will help the customers in folding clothes which is user friendly, safe and portable and can be controlled using buttons.
+Design a machine that will help the customers in folding clothes which is user friendly, safe and portable and can be controlled Automatically.
 
 
 ## **1.2 Identify Constraints**
