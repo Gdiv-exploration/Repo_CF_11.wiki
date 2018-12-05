@@ -1,10 +1,10 @@
 ##1
 |Below are identified and prioritised objectives|
-|Safety|
-|Ease of use|
-|Portability|
-|Use of standard parts|
-|Cost|
+|1|Safety|
+|2|Ease of use|
+|3|Portability|
+|4|Use of standard parts|
+|5|Cost|
 
 Assign Weightage for the stated Objectives
 
