@@ -24,7 +24,7 @@
 |------|---------------|------------------------------------|
 |1|14+|Establish Client's Objective|
 |2|Yes, the machine should be portable|
-|3|Yes, it should be controlled auotomatically|
+|3|Yes, it should be controlled automatically|
 |4|The machine should be used for business purpose|
 |5|It should be customer friendly and sturdy enough|
 |6|Yes, the machine should fold only t-shirts and shirts|Identify Constraints|
