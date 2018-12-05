@@ -41,6 +41,20 @@ Justification
 | |Use of standard parts|14|Standard parts used are having higher durability and are light weighted|
 | |Cost|5|Cost is low|
 |2|Safety|datum|                         |
+| |Ease of use|datum|Easy to operate|
+| |Portability|datum|It is comparatively less portable|
+| |Use of standard parts|datum|Standard used are high weighted|
+| |Cost|datum|Comparitively cost is high|
+|3|Safety|9|             |
+| |Ease of use|-12|Not easily operatable|
+| |Portability|-16|
+| |Use of standard parts|14|Standard parts used are having high durabiliy and low weighted|
+| |Cost|5|Cost is high|
+|4|Safety|-9|     |
+| |Ease of use|6|it is very difficult to operate|
+| |Portability|-16|
+| |Use of standard parts|14|Standard parts are having very high durability and low weighted|
+| |Cost|5|Cost is high|
 
 
 
