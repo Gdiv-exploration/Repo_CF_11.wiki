@@ -90,7 +90,7 @@ Design a machine that will help the customers in folding clothes which is user f
 
 ## **Problem definition version 1.2**
 
-Design a machine that will help the customers in folding clothes which is user friendly, safe, portable and can be controlled automatically. It should be able to fold t-shirts and shirts . It should fold 2-3 clothes in 15 minutes. The cost should not exceed Rs.5000 and it should be able to handle a load of 3kgs.
+Design a machine that will help the customers in folding clothes which is user friendly, safe, portable and can be controlled automatically. It should be able to fold t-shirts and shirts . It should fold 2-3 clothes in 15 minutes. The cost should not exceed Rs.5000.
 
 ## **1.3 Establish Functions**
 
@@ -100,7 +100,7 @@ Design a machine that will help the customers in folding clothes which is user f
 
 ## **Problem definition version 1.3**
 
-Design a machine that will help the customers in folding clothes which is user friendly, safe, portable and can be controlled using buttons. It should be able to fold t-shirts, shirts and pants. It should fold 2-3 clothes in 15 minutes. The cost should not exceed Rs.4000 and it should be able to handle a load of 3kgs. The machine should be able to display the option of start and end of the process. It should fold clothes neatly, flatly and quickly.
+Design a machine that will help the customers in folding clothes which is user friendly, safe, portable and can be controlled Automatically. It should be able to fold t-shirts and shirts. It should fold 2-3 clothes in 15 minutes. The cost should not exceed Rs.5000.It should fold clothes neatly, flatly and quickly.
 
 
 
