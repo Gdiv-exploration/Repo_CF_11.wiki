@@ -1,6 +1,6 @@
 ## Task 2.1: Problem definition for the chosen need statement.
 
-Design a machine that will help the customers in folding clothes which is user friendly, safe, portable and can be controlled remotely. It should be able to fold t-shirts, shirts and pants. It should fold 2-3 clothes in 15 minutes. The cost should not exceed Rs.4000 and it should be able to handle a load of 3kgs. The machine should be able to display the option of start and end of the process. It should fold clothes neatly, flatly and quickly.
+Design a machine that will help the customers in folding clothes which is user friendly, safe, portable and can be controlled Automatically. It should be able to fold t-shirts and shirts. It should fold 2-3 clothes in 15 minutes. The cost should not exceed Rs.5000 and it should be able to handle a load of 3kgs.It should fold clothes neatly, flatly and quickly.
 
 ## Task 2.2: Use Case diagram to represent the above system.
 
@@ -13,11 +13,9 @@ Design a machine that will help the customers in folding clothes which is user f
 | User communication|   Selecting the option|
 ||Start the operation|
 
-|Use Case 2|Sub function List|
-|---|---|
-| Sensing|Detecting the clothes|
 
-|Use Case 3|Sub function List|
+
+|Use Case 2|Sub function List|
 |---|---|
 | Folding| Start folding clothes|
 || Collecting the clothes|
