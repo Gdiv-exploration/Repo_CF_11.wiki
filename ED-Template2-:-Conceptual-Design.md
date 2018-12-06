@@ -36,7 +36,8 @@ Design a machine that will help the customers in folding clothes which is user f
 
 ## Task 2.6: Designed concepts for our need statement
 
-1.) 
+1.) ![]((https://user-images.githubusercontent.com/42732784/49569241-65cadf80-f959-11e8-93cd-acb0a2daa0e8.png)
+2.)
 
 
 
