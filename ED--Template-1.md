@@ -3,7 +3,7 @@
 1.	Designers: Bhumika A Kulkarni, Charles S Swaris, Sagar S A, Vinaylaxmi R Shanbhag
 2.	Clients: Miss Jyoti Gadad
 3.	Users:
-4.	Need Statement: It is generally seen during festivals and special occasions that all the clothing shops are very crowed. The salesmen and the labours find it difficult to entertain all the customers as organising the clothes simultaneously is a tedious task. Propose a solution for this problem.
+4.	Need Statement: It is generally seen during festivals and special occasions that all the clothing shops are very crowed. The salesmen and the labors find it difficult to entertain all the customers as organizing the clothes simultaneously is a tedious task. Propose a solution for this problem.
 
 |SI.NO|Questions such as|This questions helps the designer to|
 |-----|-----------------|------------------------------------|
@@ -13,7 +13,7 @@
 |4|Do you want to use it for business purpose or domestic purpose?|
 |5|What safety considerations do you have?|
 |6|Do you want the machine to only fold  t-shirts and shirts?|Identify Constraints|
-|7|How many clothes should the machine fold in 15 minutes?|
+|7|How many clothes should the machine fold in 3 minutes?|
 |8|What's the maximum load that the machine can take?|
 |9|How much are you willing to pay for the machine?|
 |10|Should the display the options of start and end of the process?|Establish Functions|
@@ -28,7 +28,7 @@
 |4|The machine should be used for business purpose|
 |5|It should be customer friendly and sturdy enough|
 |6|Yes, the machine should fold only t-shirts and shirts|Identify Constraints|
-|7|2-3 clothes in 15 minutes|
+|7|2-3 clothes in 3 minutes|
 |8|The machine should be able to take the load of min 4 kg|
 |9|5000/-|
 |10|No,it should not display options |Establish Functions|
@@ -50,7 +50,7 @@
 ## 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 
-|Objectives|Controlled Auotmatically|Portability|Safety|User Friendly|Score|
+|Objectives|Controlled Automatically|Portability|Safety|User Friendly|Score|
 |----------|----------------|-----------|------|-------------|-----|
 |**Controlled Automatically**|***|0|0|0|**0**|
 |**Portability**|1|***|0|0|**1**|
@@ -62,7 +62,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 1. User friendly
 2. Safety
 3. Portability
-4. Control auomatically
+4. Control automatically
 
 **Based on information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows**
 
@@ -75,13 +75,13 @@ Design a machine that will help the customers in folding clothes which is user f
 
 1. Must be able to fold t-shirts & shirts
 2. Cost should not exceed Rs5000
-3. Should be able to fold 2-3 clothes in 15 minutes
+3. Should be able to fold 2-3 clothes in 3 minutes
 4. Should be able to handle load of 3kgs
 
 
 ## **Problem definition version 1.2**
 
-Design a machine that will help the customers in folding clothes which is user friendly, safe, portable and can be controlled automatically. It should be able to fold t-shirts and shirts . It should fold 2-3 clothes in 15 minutes. The cost should not exceed Rs.5000.
+Design a machine that will help the customers in folding clothes which is user friendly, safe, portable and can be controlled automatically. It should be able to fold t-shirts and shirts . It should fold 2-3 clothes in 3 minutes. The cost should not exceed Rs.5000.
 
 ## **1.3 Establish Functions**
 
@@ -91,7 +91,7 @@ Design a machine that will help the customers in folding clothes which is user f
 
 ## **Problem definition version 1.3**
 
-Design a machine that will help the customers in folding clothes which is user friendly, safe, portable and can be controlled Automatically. It should be able to fold t-shirts and shirts. It should fold 2-3 clothes in 15 minutes. The cost should not exceed Rs.5000.It should fold clothes neatly, flatly and quickly.
+Design a machine that will help the customers in folding clothes which is user friendly, safe, portable and can be controlled Automatically. It should be able to fold t-shirts and shirts. It should fold 2-3 clothes in 3 minutes. The cost should not exceed Rs.5000.It should fold clothes neatly, flatly and quickly.
 
 
 
