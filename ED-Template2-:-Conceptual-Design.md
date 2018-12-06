@@ -38,7 +38,7 @@ Design a machine that will help the customers in folding clothes which is user f
 
 1.) ![](https://user-images.githubusercontent.com/42732784/49569241-65cadf80-f959-11e8-93cd-acb0a2daa0e8.png)
 2.)![](https://user-images.githubusercontent.com/42732784/49569315-9a3e9b80-f959-11e8-85c0-f482f58f9f27.png)
-
-
+3.)![](https://user-images.githubusercontent.com/42732784/49569417-e4278180-f959-11e8-8cd8-29e4e138a1a1.png)
+4.)
 
                     
