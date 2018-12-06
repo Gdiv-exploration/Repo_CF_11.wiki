@@ -35,33 +35,23 @@ The best concept selected is
 
 |Design Idea no.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-|1|Safety|18|It is not harmful|
+|1|Safety|18|As it is uses lighter parts and there are no sharp edges |
 | |Ease of use|6|It is easy to operate|
-| |Portability|8|it is portable|
+| |Portability|8| As it is light to carry|
 | |Use of standard parts|14|Standard parts used are having higher durability and are light weighted|
 | |Cost|5|Cost is low|
-|2|Safety|datum|                         |
+|2|Safety|datum| as it is covered  |
 | |Ease of use|datum|Easy to operate|
-| |Portability|datum|It is comparatively less portable|
-| |Use of standard parts|datum|Standard used are high weighted|
+| |Portability|datum|It is heavier|
+| |Use of standard parts|datum|Standard parts used are high weighted|
 | |Cost|datum|Comparatively cost is high|
-|3|Safety|9|             |
-| |Ease of use|-12|Not easily operatable|
-| |Portability|-16|
-| |Use of standard parts|14|Standard parts used are having high durabiliy and low weighted|
+|3|Safety|9| as it is covered by glass   |
+| |Ease of use|-12|Not easily operable|
+| |Portability|-16|its uses heavier parts|
+| |Use of standard parts|14|Standard parts used are having high durability and low weighted|
 | |Cost|5|Cost is high|
-|4|Safety|-9|     |
+|4|Safety|-9| it uses heavier metals     |
 | |Ease of use|6|it is very difficult to operate|
-| |Portability|-16|
+| |Portability|-16| as it is heavy |
 | |Use of standard parts|14|Standard parts are having very high durability and low weighted|
 | |Cost|5|Cost is high|
-
-
-
-
-
-
-
-
-
-
