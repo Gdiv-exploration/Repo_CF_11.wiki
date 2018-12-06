@@ -44,7 +44,7 @@ The best concept selected is
 | |Ease of use|datum|Easy to operate|
 | |Portability|datum|It is comparatively less portable|
 | |Use of standard parts|datum|Standard used are high weighted|
-| |Cost|datum|Comparitively cost is high|
+| |Cost|datum|Comparatively cost is high|
 |3|Safety|9|             |
 | |Ease of use|-12|Not easily operatable|
 | |Portability|-16|
