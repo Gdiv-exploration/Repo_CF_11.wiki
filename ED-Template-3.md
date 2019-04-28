@@ -1,4 +1,4 @@
-## **Below are the identified and prioritised objectives**
+## **Below are the identified and prioritised objectivves**
 
 1. Safety
 2. Ease of use
